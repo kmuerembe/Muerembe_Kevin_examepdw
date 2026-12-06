@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Sabor de Casa</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Restaurante Sabor de Casa</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Menu</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contacto</h2>
+    <p>Telefone: 84 325 0508 | Email: saborcasa@exemplo.com</p>
+
+    <form id="form-contacto" novalidate>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome">
+      <span class="erro" id="erro-nome"></span>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email">
+      <span class="erro" id="erro-email"></span>
+
+      <label for="telefone">Telefone (9 dígitos):</label>
+      <input type="tel" id="telefone" name="telefone">
+      <span class="erro" id="erro-telefone"></span>
+
+      <label for="data">Data da reserva:</label>
+      <input type="date" id="data" name="data">
+      <span class="erro" id="erro-data"></span>
+
+      <label for="assunto">Assunto:</label>
+      <select id="assunto" name="assunto">
+        <option value="">-- Escolhe --</option>
+        <option value="reserva">Reserva</option>
+        <option value="duvida">Dúvida</option>
+      </select>
+      <span class="erro" id="erro-assunto"></span>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+      <span class="erro" id="erro-mensagem"></span>
+      <small>Caracteres: <span id="contador">0</span></small>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <p id="sucesso"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sabor de Casa</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

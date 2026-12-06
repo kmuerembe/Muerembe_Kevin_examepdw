@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Sabor de Casa</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Restaurante Sabor de Casa</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="servicos.html">Menu</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+   <main>
+  <h2>Menu</h2>
+  <p>Clica em "Adicionar" para fazer o teu pedido.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Prato</th>
+        <th>Preço (MT)</th>
+        <th>Pedido</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Matapa</td>
+        <td>250</td>
+        <td><button class="btn-add" data-nome="Matapa" data-preco="250">Adicionar</button></td>
+      </tr>
+      <tr>
+        <td>Xima com frango</td>
+        <td>300</td>
+        <td><button class="btn-add" data-nome="Xima com frango" data-preco="300">Adicionar</button></td>
+      </tr>
+      <tr>
+        <td>Peixe grelhado</td>
+        <td>400</td>
+        <td><button class="btn-add" data-nome="Peixe grelhado" data-preco="400">Adicionar</button></td>
+      </tr>
+      <tr>
+        <td>Couve com Coco e arroz</td>
+        <td>150</td>
+        <td><button class="btn-add" data-nome="couve com Coco e arroz" data-preco="150">Adicionar</button></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <section id="caixa-pedido">
+    <h3>O teu pedido</h3>
+    <ul id="lista-pedido"></ul>
+    <p>Total: <strong id="total">0</strong> MT</p>
+    <button id="btn-limpar">Limpar pedido</button>
+  </section>
+</main>
+
+    <footer>
+        <p>&copy; 2026 Sabor de Casa</p>
+    </footer>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
